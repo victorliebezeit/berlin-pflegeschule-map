@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_601036c492ab7da682288ed028982ef0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_601036c492ab7da682288ed028982ef0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_601036c492ab7da682288ed028982ef0 = L.map(
+                "map_601036c492ab7da682288ed028982ef0",
+                {
+                    center: [52.52, 13.405],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a43a8167249bc8f6c63e99c113f7fa72 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a43a8167249bc8f6c63e99c113f7fa72.addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var marker_b447cfce1e15e54dd2a055891315cc6f = L.marker(
+                [52.53, 13.4],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_f55d511af668a7e92133429a36f7a866 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eMitte\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b447cfce1e15e54dd2a055891315cc6f.setIcon(div_icon_f55d511af668a7e92133429a36f7a866);
+            
+    
+            var marker_4d6ca1fdce60f4a1c7e04715710a828e = L.marker(
+                [52.505, 13.425],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_90297174b1be999c5612b7ad552401ec = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eFriedrichshain-Kreuzberg\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4d6ca1fdce60f4a1c7e04715710a828e.setIcon(div_icon_90297174b1be999c5612b7ad552401ec);
+            
+    
+            var marker_d5c5234b8fb11c1673519cc0d18a47fa = L.marker(
+                [52.58, 13.42],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_636f79f72f777ff29bdb0626ac2c4af5 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003ePankow\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d5c5234b8fb11c1673519cc0d18a47fa.setIcon(div_icon_636f79f72f777ff29bdb0626ac2c4af5);
+            
+    
+            var marker_52228945faf8835812cd56a22659f945 = L.marker(
+                [52.5, 13.29],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_fd590e91be90416970eb077cafde4b73 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eCharlottenburg-Wilmersdorf\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_52228945faf8835812cd56a22659f945.setIcon(div_icon_fd590e91be90416970eb077cafde4b73);
+            
+    
+            var marker_b0d1228cc007f92ea007da079e20bf7c = L.marker(
+                [52.545, 13.2],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_e534685d9deefe31aee59026c8b480f2 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eSpandau\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b0d1228cc007f92ea007da079e20bf7c.setIcon(div_icon_e534685d9deefe31aee59026c8b480f2);
+            
+    
+            var marker_0845c05f7af073d8f7818ddab3ccb12e = L.marker(
+                [52.43, 13.27],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_53e6acfc87da58603fc531e474d41ce3 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eSteglitz-Zehlendorf\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0845c05f7af073d8f7818ddab3ccb12e.setIcon(div_icon_53e6acfc87da58603fc531e474d41ce3);
+            
+    
+            var marker_3e6096c175abf4103987d7c02dc18503 = L.marker(
+                [52.45, 13.36],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_2c5adb9bf52705b01b259d9fd146599e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eTempelhof-Sch\u00f6neberg\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_3e6096c175abf4103987d7c02dc18503.setIcon(div_icon_2c5adb9bf52705b01b259d9fd146599e);
+            
+    
+            var marker_11606cf676e773ef07a2aa386d9dd150 = L.marker(
+                [52.45, 13.44],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_4772de190c3066b946d57615df777ccf = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eNeuk\u00f6lln\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_11606cf676e773ef07a2aa386d9dd150.setIcon(div_icon_4772de190c3066b946d57615df777ccf);
+            
+    
+            var marker_9b74954c3c139218e256fec57764839f = L.marker(
+                [52.43, 13.57],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_017fa3c724cd568db56a80e6bfc83783 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eTreptow-K\u00f6penick\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9b74954c3c139218e256fec57764839f.setIcon(div_icon_017fa3c724cd568db56a80e6bfc83783);
+            
+    
+            var marker_403e053ff6e572a610052039037d19b1 = L.marker(
+                [52.545, 13.6],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_ed3c85f97fd7d369d584baa7e77c7ddf = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eMarzahn-Hellersdorf\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_403e053ff6e572a610052039037d19b1.setIcon(div_icon_ed3c85f97fd7d369d584baa7e77c7ddf);
+            
+    
+            var marker_b18e4e2e9bae59c0bbf06bd7649484a6 = L.marker(
+                [52.515, 13.505],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_9414ff28b97e2d4bc15fa11877bbc61d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eLichtenberg\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b18e4e2e9bae59c0bbf06bd7649484a6.setIcon(div_icon_9414ff28b97e2d4bc15fa11877bbc61d);
+            
+    
+            var marker_8cfed50161e7a64ff2bdedc211910a1e = L.marker(
+                [52.59, 13.32],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var div_icon_6b6276d8d7ca07248b796a0044f5a043 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px;font-weight:bold;opacity:0.8;background:rgba(255,255,255,0.8);padding:2px 4px;border-radius:3px;border:1px solid rgba(0,0,0,0.15);\"\u003eReinickendorf\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_8cfed50161e7a64ff2bdedc211910a1e.setIcon(div_icon_6b6276d8d7ca07248b796a0044f5a043);
+            
+    
+            var marker_351a4f0c9b12d112a2a49ba22e22dd91 = L.marker(
+                [52.6357193, 13.5062001],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_81705ea7856e440145d7ab12b5ec694d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b2179c8c44d6a6e0acfb4e8cfaaa3f17 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_5b2e455ddb7020c088e2adbc4c4037e9 = $(`<div id="html_5b2e455ddb7020c088e2adbc4c4037e9" style="width: 100.0%; height: 100.0%;"><b>Akademie der Gesundheit Berlin / Brandenburg e.V.</b><br/>Schwanebecker Chaussee 4, Haus E bis H, 13125 Berlin<br/>Tel.: +49 30 94 03 06 0<br/><a href='https://www.gesundheit-akademie.de/' target='_blank'>https://www.gesundheit-akademie.de/</a></div>`)[0];
+                popup_b2179c8c44d6a6e0acfb4e8cfaaa3f17.setContent(html_5b2e455ddb7020c088e2adbc4c4037e9);
+            
+        
+
+        marker_351a4f0c9b12d112a2a49ba22e22dd91.bindPopup(popup_b2179c8c44d6a6e0acfb4e8cfaaa3f17)
+        ;
+
+        
+    
+    
+            marker_351a4f0c9b12d112a2a49ba22e22dd91.bindTooltip(
+                `<div>
+                     Akademie der Gesundheit Berlin / Brandenburg e.V.
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_351a4f0c9b12d112a2a49ba22e22dd91.setIcon(icon_81705ea7856e440145d7ab12b5ec694d);
+            
+    
+            var marker_fe5d5672e0e18ed62e4679f210e3d994 = L.marker(
+                [52.4842717, 13.4401624],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_31c3cb628131e9cec6d7dd55230d1e03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_145f2ba76df4e3deddf5c1aea0bd58c8 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_e4c88a000242d082a8298a3a09e8dbab = $(`<div id="html_e4c88a000242d082a8298a3a09e8dbab" style="width: 100.0%; height: 100.0%;"><b>Akademie Seehof gGmbH</b><br/>Elbestraße 28/29, 12045 Berlin<br/>Tel.: +49 30 80 40 91 05 0<br/><a href='https://www.akademie-seehof.de' target='_blank'>https://www.akademie-seehof.de</a></div>`)[0];
+                popup_145f2ba76df4e3deddf5c1aea0bd58c8.setContent(html_e4c88a000242d082a8298a3a09e8dbab);
+            
+        
+
+        marker_fe5d5672e0e18ed62e4679f210e3d994.bindPopup(popup_145f2ba76df4e3deddf5c1aea0bd58c8)
+        ;
+
+        
+    
+    
+            marker_fe5d5672e0e18ed62e4679f210e3d994.bindTooltip(
+                `<div>
+                     Akademie Seehof gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe5d5672e0e18ed62e4679f210e3d994.setIcon(icon_31c3cb628131e9cec6d7dd55230d1e03);
+            
+    
+            var marker_f6ce49ad2ac0a2bb232fa18f4cafc22a = L.marker(
+                [52.526374, 13.3965629],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_c80d6235ff8b1a719495f0bafe907380 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4df5ca79dcbee4937bbb94af16cd0c84 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_e7670690430ab5518ead913c49dffd40 = $(`<div id="html_e7670690430ab5518ead913c49dffd40" style="width: 100.0%; height: 100.0%;"><b>Alexianer Akademie für Gesundheitsberufe Berlin</b><br/>Große Hamburger Straße 5-11, 10115 Berlin<br/>Tel.: +49 30 400 372 700<br/><a href='https://www.alexianer-berlin-hedwigkliniken.de' target='_blank'>https://www.alexianer-berlin-hedwigkliniken.de</a></div>`)[0];
+                popup_4df5ca79dcbee4937bbb94af16cd0c84.setContent(html_e7670690430ab5518ead913c49dffd40);
+            
+        
+
+        marker_f6ce49ad2ac0a2bb232fa18f4cafc22a.bindPopup(popup_4df5ca79dcbee4937bbb94af16cd0c84)
+        ;
+
+        
+    
+    
+            marker_f6ce49ad2ac0a2bb232fa18f4cafc22a.bindTooltip(
+                `<div>
+                     Alexianer Akademie für Gesundheitsberufe Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f6ce49ad2ac0a2bb232fa18f4cafc22a.setIcon(icon_c80d6235ff8b1a719495f0bafe907380);
+            
+    
+            var marker_816f57e08d513c00dca6446eb9160cce = L.marker(
+                [52.5145493, 13.4687183],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_e2e535c473af17eae4eb93600b62f381 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9bee28da55a3e9f79a48b209a6164f6 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_888dac3b5adb7374e3124b55d1c62175 = $(`<div id="html_888dac3b5adb7374e3124b55d1c62175" style="width: 100.0%; height: 100.0%;"><b>apm Berlin</b><br/>Frankfurter Allee 77, 10247 Berlin<br/>Tel.: +49 30 470 360 700<br/><a href='https://apm.de/standorte/pflegeschulen/pflegeschule-berlin' target='_blank'>https://apm.de/standorte/pflegeschulen/pflegeschule-berlin</a></div>`)[0];
+                popup_c9bee28da55a3e9f79a48b209a6164f6.setContent(html_888dac3b5adb7374e3124b55d1c62175);
+            
+        
+
+        marker_816f57e08d513c00dca6446eb9160cce.bindPopup(popup_c9bee28da55a3e9f79a48b209a6164f6)
+        ;
+
+        
+    
+    
+            marker_816f57e08d513c00dca6446eb9160cce.bindTooltip(
+                `<div>
+                     apm Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_816f57e08d513c00dca6446eb9160cce.setIcon(icon_e2e535c473af17eae4eb93600b62f381);
+            
+    
+            var marker_57b05c7d32c9c8f882e148e4979b5e1f = L.marker(
+                [52.5310005, 13.469783],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_18e68032c256e9535d1c81732911698a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a63de1e72e0cf2c96dc7ac3fdda86b7 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_eb97159634682f7d9b3c05ed9c9e6a58 = $(`<div id="html_eb97159634682f7d9b3c05ed9c9e6a58" style="width: 100.0%; height: 100.0%;"><b>BAWI</b><br/>Franz-Jakob-Straße 2 B, 10369 Berlin<br/>Tel.: +49 30 98 60 88 10<br/><a href='https://bawi-berlin.de' target='_blank'>https://bawi-berlin.de</a></div>`)[0];
+                popup_6a63de1e72e0cf2c96dc7ac3fdda86b7.setContent(html_eb97159634682f7d9b3c05ed9c9e6a58);
+            
+        
+
+        marker_57b05c7d32c9c8f882e148e4979b5e1f.bindPopup(popup_6a63de1e72e0cf2c96dc7ac3fdda86b7)
+        ;
+
+        
+    
+    
+            marker_57b05c7d32c9c8f882e148e4979b5e1f.bindTooltip(
+                `<div>
+                     BAWI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57b05c7d32c9c8f882e148e4979b5e1f.setIcon(icon_18e68032c256e9535d1c81732911698a);
+            
+    
+            var marker_116cbc56dd1b9f0ada65d0fc7a9bcc1d = L.marker(
+                [52.5745644, 13.3264657],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_a5fa571c05e1304975960f51afa156d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8c6cafb6cef7251310f5b562230daf20 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_3c85d348c8fbfe4abac2d2afd75604d4 = $(`<div id="html_3c85d348c8fbfe4abac2d2afd75604d4" style="width: 100.0%; height: 100.0%;"><b>BBG – P1</b><br/>Waldstraße 86-90, 13403 Berlin<br/>Tel.: +49 30 130 14 17 08<br/><a href='https://www.bildungscampus-berlin.de/' target='_blank'>https://www.bildungscampus-berlin.de/</a></div>`)[0];
+                popup_8c6cafb6cef7251310f5b562230daf20.setContent(html_3c85d348c8fbfe4abac2d2afd75604d4);
+            
+        
+
+        marker_116cbc56dd1b9f0ada65d0fc7a9bcc1d.bindPopup(popup_8c6cafb6cef7251310f5b562230daf20)
+        ;
+
+        
+    
+    
+            marker_116cbc56dd1b9f0ada65d0fc7a9bcc1d.bindTooltip(
+                `<div>
+                     BBG – P1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_116cbc56dd1b9f0ada65d0fc7a9bcc1d.setIcon(icon_a5fa571c05e1304975960f51afa156d2);
+            
+    
+            var marker_c670fa87855b7b4c43a09da93e0d1736 = L.marker(
+                [52.5745644, 13.3264657],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_e138495ba55b5a7d492347d3e5e9d896 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb15bdef3d7dad318d1c96b1bf393900 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_1ee7385cebbe961651527fb7eb72d0e4 = $(`<div id="html_1ee7385cebbe961651527fb7eb72d0e4" style="width: 100.0%; height: 100.0%;"><b>BBG – P2</b><br/>Waldstraße 86-90, 13403 Berlin<br/>Tel.: +49 30 130 14 17 08<br/><a href='https://www.bildungscampus-berlin.de/' target='_blank'>https://www.bildungscampus-berlin.de/</a></div>`)[0];
+                popup_eb15bdef3d7dad318d1c96b1bf393900.setContent(html_1ee7385cebbe961651527fb7eb72d0e4);
+            
+        
+
+        marker_c670fa87855b7b4c43a09da93e0d1736.bindPopup(popup_eb15bdef3d7dad318d1c96b1bf393900)
+        ;
+
+        
+    
+    
+            marker_c670fa87855b7b4c43a09da93e0d1736.bindTooltip(
+                `<div>
+                     BBG – P2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c670fa87855b7b4c43a09da93e0d1736.setIcon(icon_e138495ba55b5a7d492347d3e5e9d896);
+            
+    
+            var marker_b419c914bc922d572d4761249b635174 = L.marker(
+                [52.5527395, 13.3606345],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_57f7c33c64b90ee74144e563fc3bbfd8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b73eb1baba6e5723118ac3703ac900d6 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_8363eaf3e8b4675063cbd353c3695d3a = $(`<div id="html_8363eaf3e8b4675063cbd353c3695d3a" style="width: 100.0%; height: 100.0%;"><b>BBG – P3</b><br/>Oudenarder Straße 16, 13347 Berlin<br/>Tel.: +49 30 450 576 182<br/><a href='https://www.bildungscampus-berlin.de/' target='_blank'>https://www.bildungscampus-berlin.de/</a></div>`)[0];
+                popup_b73eb1baba6e5723118ac3703ac900d6.setContent(html_8363eaf3e8b4675063cbd353c3695d3a);
+            
+        
+
+        marker_b419c914bc922d572d4761249b635174.bindPopup(popup_b73eb1baba6e5723118ac3703ac900d6)
+        ;
+
+        
+    
+    
+            marker_b419c914bc922d572d4761249b635174.bindTooltip(
+                `<div>
+                     BBG – P3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b419c914bc922d572d4761249b635174.setIcon(icon_57f7c33c64b90ee74144e563fc3bbfd8);
+            
+    
+            var marker_543fb791f59e1eeae89880f92e9f08cf = L.marker(
+                [52.4372244, 13.4592239],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_9698e64ae3def803fdf1d15bbcf7decf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ef8ef7a83245697b97c3f090555c3f4 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_86f9d9d73583fd837b4266740cb790d9 = $(`<div id="html_86f9d9d73583fd837b4266740cb790d9" style="width: 100.0%; height: 100.0%;"><b>BBG – P4</b><br/>Rudower Straße 48, 12351 Berlin<br/>Tel.: +49 30 130 14 17 08<br/><a href='https://www.bildungscampus-berlin.de/' target='_blank'>https://www.bildungscampus-berlin.de/</a></div>`)[0];
+                popup_7ef8ef7a83245697b97c3f090555c3f4.setContent(html_86f9d9d73583fd837b4266740cb790d9);
+            
+        
+
+        marker_543fb791f59e1eeae89880f92e9f08cf.bindPopup(popup_7ef8ef7a83245697b97c3f090555c3f4)
+        ;
+
+        
+    
+    
+            marker_543fb791f59e1eeae89880f92e9f08cf.bindTooltip(
+                `<div>
+                     BBG – P4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_543fb791f59e1eeae89880f92e9f08cf.setIcon(icon_9698e64ae3def803fdf1d15bbcf7decf);
+            
+    
+            var marker_e1ab5599893a527e1a793b72b9a7d5df = L.marker(
+                [52.4372244, 13.4592239],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_af6ec32a1d47ffae49d09f823e684939 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71cee5ffff5573021924f0a7e99e4756 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_6e586190d8f6e27a96d76372931f7f91 = $(`<div id="html_6e586190d8f6e27a96d76372931f7f91" style="width: 100.0%; height: 100.0%;"><b>BBG – P5</b><br/>Rudower Straße 48, 12351 Berlin<br/>Tel.: +49 30 130 14 17 08<br/><a href='https://www.bildungscampus-berlin.de/' target='_blank'>https://www.bildungscampus-berlin.de/</a></div>`)[0];
+                popup_71cee5ffff5573021924f0a7e99e4756.setContent(html_6e586190d8f6e27a96d76372931f7f91);
+            
+        
+
+        marker_e1ab5599893a527e1a793b72b9a7d5df.bindPopup(popup_71cee5ffff5573021924f0a7e99e4756)
+        ;
+
+        
+    
+    
+            marker_e1ab5599893a527e1a793b72b9a7d5df.bindTooltip(
+                `<div>
+                     BBG – P5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1ab5599893a527e1a793b72b9a7d5df.setIcon(icon_af6ec32a1d47ffae49d09f823e684939);
+            
+    
+            var marker_b61728d54c3f4f2e63b0bf24bf4e3476 = L.marker(
+                [52.5081898, 13.3989667],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_1a86f0e4d5dd987943bd8029ce13e9a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d34b19fbbd868e2d76e490bf91c1bf1 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_fc15777818c090ba8b0c1426883dcef1 = $(`<div id="html_fc15777818c090ba8b0c1426883dcef1" style="width: 100.0%; height: 100.0%;"><b>BRICKS Pflegeakademie</b><br/>Zimmerstraße 26-27, 10969 Berlin<br/>Tel.: +49 30 398 753 08<br/><a href='www.bricks-pflegeakademie.de' target='_blank'>www.bricks-pflegeakademie.de</a></div>`)[0];
+                popup_4d34b19fbbd868e2d76e490bf91c1bf1.setContent(html_fc15777818c090ba8b0c1426883dcef1);
+            
+        
+
+        marker_b61728d54c3f4f2e63b0bf24bf4e3476.bindPopup(popup_4d34b19fbbd868e2d76e490bf91c1bf1)
+        ;
+
+        
+    
+    
+            marker_b61728d54c3f4f2e63b0bf24bf4e3476.bindTooltip(
+                `<div>
+                     BRICKS Pflegeakademie
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b61728d54c3f4f2e63b0bf24bf4e3476.setIcon(icon_1a86f0e4d5dd987943bd8029ce13e9a4);
+            
+    
+            var marker_ea1dde18974315f8c6f14156d86d3f1c = L.marker(
+                [52.4967019, 13.4432098],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_07262c8466192e788b26908011ab1077 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_defa2b1bb103f909e2734de262d2d723 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_6f63f0122ba40a2ba64ed813242f8591 = $(`<div id="html_6f63f0122ba40a2ba64ed813242f8591" style="width: 100.0%; height: 100.0%;"><b>BWK Bildungswerk in Kreuzberg GmbH</b><br/>Cuvrystraße 34, 10997 Berlin<br/>Tel.: + 49 30 61 79 29 33<br/><a href='https://www.bwk-berlin.de/' target='_blank'>https://www.bwk-berlin.de/</a></div>`)[0];
+                popup_defa2b1bb103f909e2734de262d2d723.setContent(html_6f63f0122ba40a2ba64ed813242f8591);
+            
+        
+
+        marker_ea1dde18974315f8c6f14156d86d3f1c.bindPopup(popup_defa2b1bb103f909e2734de262d2d723)
+        ;
+
+        
+    
+    
+            marker_ea1dde18974315f8c6f14156d86d3f1c.bindTooltip(
+                `<div>
+                     BWK Bildungswerk in Kreuzberg GmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ea1dde18974315f8c6f14156d86d3f1c.setIcon(icon_07262c8466192e788b26908011ab1077);
+            
+    
+            var marker_14e830203dc6d5952e4d67ea2d51f0f1 = L.marker(
+                [52.4711953, 13.3656632],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_15979050a562079869af35192d5aa994 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22ba6faf3c7204cf5f09b0c08c687242 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_8234461de44250a044a5dd4d51cc6ca2 = $(`<div id="html_8234461de44250a044a5dd4d51cc6ca2" style="width: 100.0%; height: 100.0%;"><b>Campus Pflegeschule</b><br/>Geneststraße 5, 10368 Berlin<br/>Tel.: + 49 30 755 121 00 13<br/><a href='https://www.campus-berlin.de' target='_blank'>https://www.campus-berlin.de</a></div>`)[0];
+                popup_22ba6faf3c7204cf5f09b0c08c687242.setContent(html_8234461de44250a044a5dd4d51cc6ca2);
+            
+        
+
+        marker_14e830203dc6d5952e4d67ea2d51f0f1.bindPopup(popup_22ba6faf3c7204cf5f09b0c08c687242)
+        ;
+
+        
+    
+    
+            marker_14e830203dc6d5952e4d67ea2d51f0f1.bindTooltip(
+                `<div>
+                     Campus Pflegeschule
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_14e830203dc6d5952e4d67ea2d51f0f1.setIcon(icon_15979050a562079869af35192d5aa994);
+            
+    
+            var marker_4412d94e9ec46850a5b8b946457bd735 = L.marker(
+                [52.5084508, 13.4501088],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_524200c9b589fd53c43871bc0baf0ba5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22bfeaf466aff8b403ab9348bb291977 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_9f6989a12895a74a429cab982329ea60 = $(`<div id="html_9f6989a12895a74a429cab982329ea60" style="width: 100.0%; height: 100.0%;"><b>Concept-Berufliche Schulen gGmbH</b><br/>Revaler Straße 100, 10245 Berlin<br/>Tel.: + 49 30 48 48 58 54<br/><a href='https://www.concept-berlin.de' target='_blank'>https://www.concept-berlin.de</a></div>`)[0];
+                popup_22bfeaf466aff8b403ab9348bb291977.setContent(html_9f6989a12895a74a429cab982329ea60);
+            
+        
+
+        marker_4412d94e9ec46850a5b8b946457bd735.bindPopup(popup_22bfeaf466aff8b403ab9348bb291977)
+        ;
+
+        
+    
+    
+            marker_4412d94e9ec46850a5b8b946457bd735.bindTooltip(
+                `<div>
+                     Concept-Berufliche Schulen gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4412d94e9ec46850a5b8b946457bd735.setIcon(icon_524200c9b589fd53c43871bc0baf0ba5);
+            
+    
+            var marker_ced0f2254ae75da29b145275f8241807 = L.marker(
+                [52.5422251, 13.3473481],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_016d74121bdbd6dc3e10cc4951558d9e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5ed158b73f48f24b4c9fcc700d88515 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_918927b3c9e2bdc370d16d6bc7630e54 = $(`<div id="html_918927b3c9e2bdc370d16d6bc7630e54" style="width: 100.0%; height: 100.0%;"><b>DHZB Akademie Fachbereich Pflege</b><br/>Augustenburger Platz 1, 13353 Berlin<br/>Tel.: + 49 30 45 93 71 30<br/><a href='https://www.dhzb.de' target='_blank'>https://www.dhzb.de</a></div>`)[0];
+                popup_b5ed158b73f48f24b4c9fcc700d88515.setContent(html_918927b3c9e2bdc370d16d6bc7630e54);
+            
+        
+
+        marker_ced0f2254ae75da29b145275f8241807.bindPopup(popup_b5ed158b73f48f24b4c9fcc700d88515)
+        ;
+
+        
+    
+    
+            marker_ced0f2254ae75da29b145275f8241807.bindTooltip(
+                `<div>
+                     DHZB Akademie Fachbereich Pflege
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ced0f2254ae75da29b145275f8241807.setIcon(icon_016d74121bdbd6dc3e10cc4951558d9e);
+            
+    
+            var marker_c46fac8d63bc7a2a23d289bc4d09b2ac = L.marker(
+                [52.5206596, 13.2775493],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_f8e75fed868f74be3164757423d6de10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkpurple",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb6704f8f7f2d25e971ada4cb66e9300 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_22452b35a4866707166b33cb0c5c5c01 = $(`<div id="html_22452b35a4866707166b33cb0c5c5c01" style="width: 100.0%; height: 100.0%;"><b>DRK-Schwesternschaft Berlin e.V.</b><br/>Spandauer Damm 130, 14050 Berlin<br/>Tel.: + 49 30 30 35 47 55<br/><a href='https://www.bizbildungszentrum.de' target='_blank'>https://www.bizbildungszentrum.de</a></div>`)[0];
+                popup_eb6704f8f7f2d25e971ada4cb66e9300.setContent(html_22452b35a4866707166b33cb0c5c5c01);
+            
+        
+
+        marker_c46fac8d63bc7a2a23d289bc4d09b2ac.bindPopup(popup_eb6704f8f7f2d25e971ada4cb66e9300)
+        ;
+
+        
+    
+    
+            marker_c46fac8d63bc7a2a23d289bc4d09b2ac.bindTooltip(
+                `<div>
+                     DRK-Schwesternschaft Berlin e.V.
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c46fac8d63bc7a2a23d289bc4d09b2ac.setIcon(icon_f8e75fed868f74be3164757423d6de10);
+            
+    
+            var marker_8d4d4505066b339f96f28454dd457135 = L.marker(
+                [52.5696928, 13.1948469],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_d99c9317c016559cae4ec607ddcacf69 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_acf2a79267a195c5c6606ea598febfd8 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_9bf7524efdebf0c37918112af417f480 = $(`<div id="html_9bf7524efdebf0c37918112af417f480" style="width: 100.0%; height: 100.0%;"><b>Soziale Fachschulen Johannesstift Diakonie</b><br/>Schönwalder Allee 26 / Haus 46, 13587 Berlin<br/>Tel.: + 49 30 33 609 402<br/><a href='https://www.johannesstift-diakonie.de/karriere-bildung' target='_blank'>https://www.johannesstift-diakonie.de/karriere-bildung</a></div>`)[0];
+                popup_acf2a79267a195c5c6606ea598febfd8.setContent(html_9bf7524efdebf0c37918112af417f480);
+            
+        
+
+        marker_8d4d4505066b339f96f28454dd457135.bindPopup(popup_acf2a79267a195c5c6606ea598febfd8)
+        ;
+
+        
+    
+    
+            marker_8d4d4505066b339f96f28454dd457135.bindTooltip(
+                `<div>
+                     Soziale Fachschulen Johannesstift Diakonie
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8d4d4505066b339f96f28454dd457135.setIcon(icon_d99c9317c016559cae4ec607ddcacf69);
+            
+    
+            var marker_c23f5ac3585beff4c56b3617a7ddc0ab = L.marker(
+                [52.5279222, 13.508992],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_6489d0f2a8cf2bbccbdd5ab26c0c9da9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightblue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_460577e2c10547131b263afdb9a7b6ca = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_077c4ac02339d7d6d7af4b1bfc7d3bc8 = $(`<div id="html_077c4ac02339d7d6d7af4b1bfc7d3bc8" style="width: 100.0%; height: 100.0%;"><b>Pflegeschule (PflBG) des Ev. Krankenhauses Königin Elisabeth</b><br/>Herzbergstraße 79, 10365 Berlin<br/>Tel.: + 49 30 54 72 51 01<br/><a href='https://www.keh-berlin.de' target='_blank'>https://www.keh-berlin.de</a></div>`)[0];
+                popup_460577e2c10547131b263afdb9a7b6ca.setContent(html_077c4ac02339d7d6d7af4b1bfc7d3bc8);
+            
+        
+
+        marker_c23f5ac3585beff4c56b3617a7ddc0ab.bindPopup(popup_460577e2c10547131b263afdb9a7b6ca)
+        ;
+
+        
+    
+    
+            marker_c23f5ac3585beff4c56b3617a7ddc0ab.bindTooltip(
+                `<div>
+                     Pflegeschule (PflBG) des Ev. Krankenhauses Königin Elisabeth
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c23f5ac3585beff4c56b3617a7ddc0ab.setIcon(icon_6489d0f2a8cf2bbccbdd5ab26c0c9da9);
+            
+    
+            var marker_40c58205ce016825b58d3ae3b55d7aa9 = L.marker(
+                [52.484718, 13.2969368],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_2d397797b3524a2ccc1ce5fc2c3be311 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc9fc40b283d64dae084c0864d02151f = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_2ed4bf18e81da38bc45df93df65ff634 = $(`<div id="html_2ed4bf18e81da38bc45df93df65ff634" style="width: 100.0%; height: 100.0%;"><b>Gesundheitsfachschule Berlin Ev. Waldkrankenhaus Spandau/Martin-Luther-Krankenhaus</b><br/>Hohenzollerndamm 150, 14199 Berlin<br/>Tel.: + 49 30 290 255 290 oder 291<br/><a href='https://www.johannesstift-diakonie.de/karriere-bildung' target='_blank'>https://www.johannesstift-diakonie.de/karriere-bildung</a></div>`)[0];
+                popup_dc9fc40b283d64dae084c0864d02151f.setContent(html_2ed4bf18e81da38bc45df93df65ff634);
+            
+        
+
+        marker_40c58205ce016825b58d3ae3b55d7aa9.bindPopup(popup_dc9fc40b283d64dae084c0864d02151f)
+        ;
+
+        
+    
+    
+            marker_40c58205ce016825b58d3ae3b55d7aa9.bindTooltip(
+                `<div>
+                     Gesundheitsfachschule Berlin Ev. Waldkrankenhaus Spandau/Martin-Luther-Krankenhaus
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_40c58205ce016825b58d3ae3b55d7aa9.setIcon(icon_2d397797b3524a2ccc1ce5fc2c3be311);
+            
+    
+            var marker_8f90c7585a5e5cf35dfc8c9d1ef75a82 = L.marker(
+                [52.5058779, 13.3930863],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_053f505a470fcc021eb9e0bbc2884677 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bccc00f94ed73e8fece5de7b1a894ce7 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_ad99740d2bab0e754cf993e55bf71eba = $(`<div id="html_ad99740d2bab0e754cf993e55bf71eba" style="width: 100.0%; height: 100.0%;"><b>FORUM Berufsbildung</b><br/>Charlottenstraße 2, 10969 Berlin<br/>Tel.: + 49 030 25 900 8 0<br/><a href='https://www.forum-berufsbildung.de' target='_blank'>https://www.forum-berufsbildung.de</a></div>`)[0];
+                popup_bccc00f94ed73e8fece5de7b1a894ce7.setContent(html_ad99740d2bab0e754cf993e55bf71eba);
+            
+        
+
+        marker_8f90c7585a5e5cf35dfc8c9d1ef75a82.bindPopup(popup_bccc00f94ed73e8fece5de7b1a894ce7)
+        ;
+
+        
+    
+    
+            marker_8f90c7585a5e5cf35dfc8c9d1ef75a82.bindTooltip(
+                `<div>
+                     FORUM Berufsbildung
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8f90c7585a5e5cf35dfc8c9d1ef75a82.setIcon(icon_053f505a470fcc021eb9e0bbc2884677);
+            
+    
+            var marker_2d573baa54b616ddd80deb1135386d70 = L.marker(
+                [52.5850159, 13.3179598],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_60df52cf8f16bb9a80f0a8a270dbea5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b42781f7bb98339e511184c34c52cdd = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_b66da765ec9fa10102ab9c56116f696f = $(`<div id="html_b66da765ec9fa10102ab9c56116f696f" style="width: 100.0%; height: 100.0%;"><b>GALB</b><br/>Holzhauser Straße 180, 13509 Berlin<br/>Tel.: + 49 30 224 63 511<br/><a href='https://www.galb-berlin.de' target='_blank'>https://www.galb-berlin.de</a></div>`)[0];
+                popup_3b42781f7bb98339e511184c34c52cdd.setContent(html_b66da765ec9fa10102ab9c56116f696f);
+            
+        
+
+        marker_2d573baa54b616ddd80deb1135386d70.bindPopup(popup_3b42781f7bb98339e511184c34c52cdd)
+        ;
+
+        
+    
+    
+            marker_2d573baa54b616ddd80deb1135386d70.bindTooltip(
+                `<div>
+                     GALB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d573baa54b616ddd80deb1135386d70.setIcon(icon_60df52cf8f16bb9a80f0a8a270dbea5e);
+            
+    
+            var marker_512d3fbac3ea0950485c46f601a3872d = L.marker(
+                [52.5524967, 13.5419655],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_6a9dfaa626c07ffb460ff88cb33e90fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38caff3a457c2d1d71c5e5d36f999e5d = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_ff4aed456abf14dc3be1f672ad298c7f = $(`<div id="html_ff4aed456abf14dc3be1f672ad298c7f" style="width: 100.0%; height: 100.0%;"><b>gfp Gesellschaft für Pflege- und Sozialberufe gGmbH</b><br/>Bitterfelder Straße 13, 12681 Berlin<br/>Tel.: + 49 30 930 207 0<br/><a href='https://www.gfp-berlin.de' target='_blank'>https://www.gfp-berlin.de</a></div>`)[0];
+                popup_38caff3a457c2d1d71c5e5d36f999e5d.setContent(html_ff4aed456abf14dc3be1f672ad298c7f);
+            
+        
+
+        marker_512d3fbac3ea0950485c46f601a3872d.bindPopup(popup_38caff3a457c2d1d71c5e5d36f999e5d)
+        ;
+
+        
+    
+    
+            marker_512d3fbac3ea0950485c46f601a3872d.bindTooltip(
+                `<div>
+                     gfp Gesellschaft für Pflege- und Sozialberufe gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_512d3fbac3ea0950485c46f601a3872d.setIcon(icon_6a9dfaa626c07ffb460ff88cb33e90fc);
+            
+    
+            var marker_845c039946e4ec725883e5621599ca86 = L.marker(
+                [52.5142138, 13.3213532],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_9d8fab2cae070a46cda394b9257bea7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_768ff80ddf89721bf723ceab54024c27 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_f6e06564b81c020b00fcd8c9563db4f3 = $(`<div id="html_f6e06564b81c020b00fcd8c9563db4f3" style="width: 100.0%; height: 100.0%;"><b>Grone Akademie für Pflege- und Gesundheitsberufe Berlin</b><br/>Ernst-Reuter-Platz 10, 10587 Berlin<br/>Tel.: + 49 30 53 62 15 40<br/><a href='https://www.grone.de' target='_blank'>https://www.grone.de</a></div>`)[0];
+                popup_768ff80ddf89721bf723ceab54024c27.setContent(html_f6e06564b81c020b00fcd8c9563db4f3);
+            
+        
+
+        marker_845c039946e4ec725883e5621599ca86.bindPopup(popup_768ff80ddf89721bf723ceab54024c27)
+        ;
+
+        
+    
+    
+            marker_845c039946e4ec725883e5621599ca86.bindTooltip(
+                `<div>
+                     Grone Akademie für Pflege- und Gesundheitsberufe Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_845c039946e4ec725883e5621599ca86.setIcon(icon_9d8fab2cae070a46cda394b9257bea7e);
+            
+    
+            var marker_a66c5449ae37c35befe846394efddf36 = L.marker(
+                [52.5229073, 13.3875704],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_81bba5ba8c965d3a6f63120031e793f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f1b0b9dcd74d87a531611807d5bc5a65 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_417da300b19e54c88728e7a97a48858f = $(`<div id="html_417da300b19e54c88728e7a97a48858f" style="width: 100.0%; height: 100.0%;"><b>HELIOS Bildungszentrum Berlin</b><br/>Friedrichstraße 136, 10117 Berlin<br/>Tel.: + 49 30 587 66 7521<br/><a href='https://www.helios-gesundheit.de' target='_blank'>https://www.helios-gesundheit.de</a></div>`)[0];
+                popup_f1b0b9dcd74d87a531611807d5bc5a65.setContent(html_417da300b19e54c88728e7a97a48858f);
+            
+        
+
+        marker_a66c5449ae37c35befe846394efddf36.bindPopup(popup_f1b0b9dcd74d87a531611807d5bc5a65)
+        ;
+
+        
+    
+    
+            marker_a66c5449ae37c35befe846394efddf36.bindTooltip(
+                `<div>
+                     HELIOS Bildungszentrum Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a66c5449ae37c35befe846394efddf36.setIcon(icon_81bba5ba8c965d3a6f63120031e793f3);
+            
+    
+            var marker_d5381011583f2a903dfaf3d7d38386d9 = L.marker(
+                [52.5350209, 13.3880042],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_4bd3a9f0361c01bd818ad26a1d52112b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f864feed158a8fe27f45eae0897821aa = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_0eadb904cdf25116f59afed527f3a154 = $(`<div id="html_0eadb904cdf25116f59afed527f3a154" style="width: 100.0%; height: 100.0%;"><b>Hoffnungstaler Stiftung Lobetal Lazarus Pflegeschule</b><br/>Bernauer Straße 115-118, 13355 Berlin<br/>Tel.: + 49 30 46 705 204 oder 209<br/><a href='https://lazarus-schulen.de/' target='_blank'>https://lazarus-schulen.de/</a></div>`)[0];
+                popup_f864feed158a8fe27f45eae0897821aa.setContent(html_0eadb904cdf25116f59afed527f3a154);
+            
+        
+
+        marker_d5381011583f2a903dfaf3d7d38386d9.bindPopup(popup_f864feed158a8fe27f45eae0897821aa)
+        ;
+
+        
+    
+    
+            marker_d5381011583f2a903dfaf3d7d38386d9.bindTooltip(
+                `<div>
+                     Hoffnungstaler Stiftung Lobetal Lazarus Pflegeschule
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d5381011583f2a903dfaf3d7d38386d9.setIcon(icon_4bd3a9f0361c01bd818ad26a1d52112b);
+            
+    
+            var marker_fa556129140c7c79c62d89a18f0c49dd = L.marker(
+                [52.5157402, 13.3055416],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_637b4a81a845938909260f5c1c726769 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ddd6dc410028eedf808d775e28ebe22 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_e430ec048f73fc64d241abb417c229b2 = $(`<div id="html_e430ec048f73fc64d241abb417c229b2" style="width: 100.0%; height: 100.0%;"><b>IFAG Institut für angewandte Gerontologie gGmbH</b><br/>Haubachstraße 8, 10585 Berlin<br/>Tel.: + 49 30 3415034<br/><a href='https://www.ifag-berlin.de' target='_blank'>https://www.ifag-berlin.de</a></div>`)[0];
+                popup_1ddd6dc410028eedf808d775e28ebe22.setContent(html_e430ec048f73fc64d241abb417c229b2);
+            
+        
+
+        marker_fa556129140c7c79c62d89a18f0c49dd.bindPopup(popup_1ddd6dc410028eedf808d775e28ebe22)
+        ;
+
+        
+    
+    
+            marker_fa556129140c7c79c62d89a18f0c49dd.bindTooltip(
+                `<div>
+                     IFAG Institut für angewandte Gerontologie gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fa556129140c7c79c62d89a18f0c49dd.setIcon(icon_637b4a81a845938909260f5c1c726769);
+            
+    
+            var marker_9a651eccd692c9c971f30e51eb45db06 = L.marker(
+                [52.5135764, 13.3209539],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_fd8804323f3e8a41e166e083a1cc4f5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f77be19a3a2675db8305a3705fcb4d37 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_89be59ad2b92a95836ce64d745a3f154 = $(`<div id="html_89be59ad2b92a95836ce64d745a3f154" style="width: 100.0%; height: 100.0%;"><b>ISNB International School of Nursing Berlin</b><br/>Ernst-Reuter-Platz 8, 10587 Berlin<br/>Tel.: + 49 318 73 39-0<br/><a href='https://www.isnb.eu/' target='_blank'>https://www.isnb.eu/</a></div>`)[0];
+                popup_f77be19a3a2675db8305a3705fcb4d37.setContent(html_89be59ad2b92a95836ce64d745a3f154);
+            
+        
+
+        marker_9a651eccd692c9c971f30e51eb45db06.bindPopup(popup_f77be19a3a2675db8305a3705fcb4d37)
+        ;
+
+        
+    
+    
+            marker_9a651eccd692c9c971f30e51eb45db06.bindTooltip(
+                `<div>
+                     ISNB International School of Nursing Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9a651eccd692c9c971f30e51eb45db06.setIcon(icon_fd8804323f3e8a41e166e083a1cc4f5e);
+            
+    
+            var marker_7cf23b300e3d8493f192c587887fe74f = L.marker(
+                [52.5350366, 13.2742541],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_4ca73abcf81ac314368009d2f1bb2283 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7f0f3382ec18509838d18995d1a4ad4 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_0070b1bfd51e123275932c07349aa965 = $(`<div id="html_0070b1bfd51e123275932c07349aa965" style="width: 100.0%; height: 100.0%;"><b>Johanniter-Akademie Berlin/Brandenburg</b><br/>Siemensdamm 50, 13629 Berlin<br/>Tel.: + 49 30 816 901 15 20<br/><a href='https://www.johanniter.de' target='_blank'>https://www.johanniter.de</a></div>`)[0];
+                popup_d7f0f3382ec18509838d18995d1a4ad4.setContent(html_0070b1bfd51e123275932c07349aa965);
+            
+        
+
+        marker_7cf23b300e3d8493f192c587887fe74f.bindPopup(popup_d7f0f3382ec18509838d18995d1a4ad4)
+        ;
+
+        
+    
+    
+            marker_7cf23b300e3d8493f192c587887fe74f.bindTooltip(
+                `<div>
+                     Johanniter-Akademie Berlin/Brandenburg
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7cf23b300e3d8493f192c587887fe74f.setIcon(icon_4ca73abcf81ac314368009d2f1bb2283);
+            
+    
+            var marker_732ea5f2c44a8d4386c851202528e4f2 = L.marker(
+                [52.5248933, 13.4800899],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_2ba093b59bcfc67ab52dc74289c5f106 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a98f6deb64775019ea060728cb27a7f5 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_1060ebd9838ba84f4ecb905804ba9cb0 = $(`<div id="html_1060ebd9838ba84f4ecb905804ba9cb0" style="width: 100.0%; height: 100.0%;"><b>Ludwig Fresenius Schulen GmbH</b><br/>Möllendorfstr. 52, 10367 Berlin<br/>Tel.: + 49 30 54 55 240<br/><a href='https://www.ludwig-fresenius.de' target='_blank'>https://www.ludwig-fresenius.de</a></div>`)[0];
+                popup_a98f6deb64775019ea060728cb27a7f5.setContent(html_1060ebd9838ba84f4ecb905804ba9cb0);
+            
+        
+
+        marker_732ea5f2c44a8d4386c851202528e4f2.bindPopup(popup_a98f6deb64775019ea060728cb27a7f5)
+        ;
+
+        
+    
+    
+            marker_732ea5f2c44a8d4386c851202528e4f2.bindTooltip(
+                `<div>
+                     Ludwig Fresenius Schulen GmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_732ea5f2c44a8d4386c851202528e4f2.setIcon(icon_2ba093b59bcfc67ab52dc74289c5f106);
+            
+    
+            var marker_95b977fc347e8fd4d14bbbeef3a2682a = L.marker(
+                [52.4243545, 13.3491711],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_9259d23d30a40d00d50ff767ad338264 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f16edd233e6859d3f67c082846799777 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_564bfc95cf52e1edb0352ed88abf033c = $(`<div id="html_564bfc95cf52e1edb0352ed88abf033c" style="width: 100.0%; height: 100.0%;"><b>Marien Pflegeschule Berlin</b><br/>Gallwitzallee 123-143, 12249 Berlin<br/>Tel.: + 49 30 767 83 261<br/><a href='http://www.schule-smb.de' target='_blank'>http://www.schule-smb.de</a></div>`)[0];
+                popup_f16edd233e6859d3f67c082846799777.setContent(html_564bfc95cf52e1edb0352ed88abf033c);
+            
+        
+
+        marker_95b977fc347e8fd4d14bbbeef3a2682a.bindPopup(popup_f16edd233e6859d3f67c082846799777)
+        ;
+
+        
+    
+    
+            marker_95b977fc347e8fd4d14bbbeef3a2682a.bindTooltip(
+                `<div>
+                     Marien Pflegeschule Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_95b977fc347e8fd4d14bbbeef3a2682a.setIcon(icon_9259d23d30a40d00d50ff767ad338264);
+            
+    
+            var marker_839ce441f58cf70780eb5d9dc029e9c4 = L.marker(
+                [52.5536042, 13.359746],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_b7b8346c0f5205f5a4c2b70628e28d28 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bfc5146f83b130bc15e3903e56470002 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_e2b7547b20f1e5a740f25215be4a7a4b = $(`<div id="html_e2b7547b20f1e5a740f25215be4a7a4b" style="width: 100.0%; height: 100.0%;"><b>meco Akademie</b><br/>Seestraße 64 – 67, 13347 Berlin<br/>Tel.: + 49 30 767 83 261<br/><a href='http://www.schule-smb.de' target='_blank'>http://www.schule-smb.de</a></div>`)[0];
+                popup_bfc5146f83b130bc15e3903e56470002.setContent(html_e2b7547b20f1e5a740f25215be4a7a4b);
+            
+        
+
+        marker_839ce441f58cf70780eb5d9dc029e9c4.bindPopup(popup_bfc5146f83b130bc15e3903e56470002)
+        ;
+
+        
+    
+    
+            marker_839ce441f58cf70780eb5d9dc029e9c4.bindTooltip(
+                `<div>
+                     meco Akademie
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_839ce441f58cf70780eb5d9dc029e9c4.setIcon(icon_b7b8346c0f5205f5a4c2b70628e28d28);
+            
+    
+            var marker_b9a5c64948031742ca1d063cb4c5e965 = L.marker(
+                [52.5191728, 13.5683225],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_cfb10d085dbc0523a0e63fbfdc08af62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90ede23f493d18a467516c4d9b37710a = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_cd84cdf5895d0fcae52d5b9c6ffa3702 = $(`<div id="html_cd84cdf5895d0fcae52d5b9c6ffa3702" style="width: 100.0%; height: 100.0%;"><b>Medizinische Akademie am ukb</b><br/>Warener Str 7, 12683 Berlin<br/>Tel.: + 49 30 5681-1905/1906<br/><a href='https://www.bg-kliniken.de/unfallkrankenhaus-berlin/' target='_blank'>https://www.bg-kliniken.de/unfallkrankenhaus-berlin/</a></div>`)[0];
+                popup_90ede23f493d18a467516c4d9b37710a.setContent(html_cd84cdf5895d0fcae52d5b9c6ffa3702);
+            
+        
+
+        marker_b9a5c64948031742ca1d063cb4c5e965.bindPopup(popup_90ede23f493d18a467516c4d9b37710a)
+        ;
+
+        
+    
+    
+            marker_b9a5c64948031742ca1d063cb4c5e965.bindTooltip(
+                `<div>
+                     Medizinische Akademie am ukb
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b9a5c64948031742ca1d063cb4c5e965.setIcon(icon_cfb10d085dbc0523a0e63fbfdc08af62);
+            
+    
+            var marker_bfe02c6d538568d662ddc703d6c81c73 = L.marker(
+                [52.5245223, 13.4808393],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_0eaf496d43ad9d653078c8a8d6c461dc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c88382d5219aefc622b974ae14de3f39 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_8c6f1dda8094e534218ffd81bdcff131 = $(`<div id="html_8c6f1dda8094e534218ffd81bdcff131" style="width: 100.0%; height: 100.0%;"><b>Pflegeschule Berlin – international</b><br/>Möllendorffstraße 49, 10367 Berlin<br/>Tel.: + 49 30 240 00 640<br/><a href='https://pflegeschule-berlin.com' target='_blank'>https://pflegeschule-berlin.com</a></div>`)[0];
+                popup_c88382d5219aefc622b974ae14de3f39.setContent(html_8c6f1dda8094e534218ffd81bdcff131);
+            
+        
+
+        marker_bfe02c6d538568d662ddc703d6c81c73.bindPopup(popup_c88382d5219aefc622b974ae14de3f39)
+        ;
+
+        
+    
+    
+            marker_bfe02c6d538568d662ddc703d6c81c73.bindTooltip(
+                `<div>
+                     Pflegeschule Berlin – international
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bfe02c6d538568d662ddc703d6c81c73.setIcon(icon_0eaf496d43ad9d653078c8a8d6c461dc);
+            
+    
+            var marker_723d5fa0f279922c3066a1904e02a381 = L.marker(
+                [52.5649899, 13.4144257],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_f3336403cdd55042ec80f555296a2cc3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_395a4567910545e0a00c41876c789154 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_332ee317888b74c1f870b6130713612c = $(`<div id="html_332ee317888b74c1f870b6130713612c" style="width: 100.0%; height: 100.0%;"><b>Plan B Pflegeschule des EBG</b><br/>Borkumstraße 2, 13189 Berlin<br/>Tel.: + 49 30 22 01 17 94-0<br/><a href='https://www.ebg.de' target='_blank'>https://www.ebg.de</a></div>`)[0];
+                popup_395a4567910545e0a00c41876c789154.setContent(html_332ee317888b74c1f870b6130713612c);
+            
+        
+
+        marker_723d5fa0f279922c3066a1904e02a381.bindPopup(popup_395a4567910545e0a00c41876c789154)
+        ;
+
+        
+    
+    
+            marker_723d5fa0f279922c3066a1904e02a381.bindTooltip(
+                `<div>
+                     Plan B Pflegeschule des EBG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_723d5fa0f279922c3066a1904e02a381.setIcon(icon_f3336403cdd55042ec80f555296a2cc3);
+            
+    
+            var marker_77e2edd053c4220abc3732150b098345 = L.marker(
+                [52.5864465, 13.2868224],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_9ffcf20f4d13a1a620c0af0031962473 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3708804585c36178f68b5dc2c62dc59 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_f7938e674a6ba94d31344268b226baae = $(`<div id="html_f7938e674a6ba94d31344268b226baae" style="width: 100.0%; height: 100.0%;"><b>RENAFAN Akademie gGmbH</b><br/>Berliner Straße 36/37, 13507 Berlin<br/>Tel.: + 49 30 43 81 90 915<br/><a href='https://renafan-akademie.de/' target='_blank'>https://renafan-akademie.de/</a></div>`)[0];
+                popup_c3708804585c36178f68b5dc2c62dc59.setContent(html_f7938e674a6ba94d31344268b226baae);
+            
+        
+
+        marker_77e2edd053c4220abc3732150b098345.bindPopup(popup_c3708804585c36178f68b5dc2c62dc59)
+        ;
+
+        
+    
+    
+            marker_77e2edd053c4220abc3732150b098345.bindTooltip(
+                `<div>
+                     RENAFAN Akademie gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_77e2edd053c4220abc3732150b098345.setIcon(icon_9ffcf20f4d13a1a620c0af0031962473);
+            
+    
+            var marker_2f40ee4904e660d2a89b512e689924bc = L.marker(
+                [52.586333, 13.3561926],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_f41792d77a6a43e0456a6fddd77d59b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a6c5f9f961de28705f6f246f630b76e6 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_92875c81d9c2a237686ff838d07f6b4e = $(`<div id="html_92875c81d9c2a237686ff838d07f6b4e" style="width: 100.0%; height: 100.0%;"><b>St. Hildegard Akademie Berlin</b><br/>Hertzstraße 67, 13158 Berlin<br/>Tel.: + 49 30 49 85 79 25<br/><a href='https://hildegard-akademie-berlin.de/' target='_blank'>https://hildegard-akademie-berlin.de/</a></div>`)[0];
+                popup_a6c5f9f961de28705f6f246f630b76e6.setContent(html_92875c81d9c2a237686ff838d07f6b4e);
+            
+        
+
+        marker_2f40ee4904e660d2a89b512e689924bc.bindPopup(popup_a6c5f9f961de28705f6f246f630b76e6)
+        ;
+
+        
+    
+    
+            marker_2f40ee4904e660d2a89b512e689924bc.bindTooltip(
+                `<div>
+                     St. Hildegard Akademie Berlin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2f40ee4904e660d2a89b512e689924bc.setIcon(icon_f41792d77a6a43e0456a6fddd77d59b7);
+            
+    
+            var marker_c40be6fd9fc2747f3259c1f629161a1f = L.marker(
+                [52.4781421, 13.3729493],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_79f06c936a6b658479007bdd76cc8330 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90290598e257ead5e8499ff45fc3df97 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_3059d39df3df4a154c5303356575230b = $(`<div id="html_3059d39df3df4a154c5303356575230b" style="width: 100.0%; height: 100.0%;"><b>Schule für Gesundheitsberufe Berlin GmbH</b><br/>Wüsthoffstraße 15, 12101 Berlin<br/>Tel.: + 49 30 7882 2371<br/><a href='https://www.gesundheitsberufe-berlin.com' target='_blank'>https://www.gesundheitsberufe-berlin.com</a></div>`)[0];
+                popup_90290598e257ead5e8499ff45fc3df97.setContent(html_3059d39df3df4a154c5303356575230b);
+            
+        
+
+        marker_c40be6fd9fc2747f3259c1f629161a1f.bindPopup(popup_90290598e257ead5e8499ff45fc3df97)
+        ;
+
+        
+    
+    
+            marker_c40be6fd9fc2747f3259c1f629161a1f.bindTooltip(
+                `<div>
+                     Schule für Gesundheitsberufe Berlin GmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c40be6fd9fc2747f3259c1f629161a1f.setIcon(icon_79f06c936a6b658479007bdd76cc8330);
+            
+    
+            var marker_9811884b00d7f518a7f136c8e879b23c = L.marker(
+                [52.4992637, 13.3803614],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_d7c40056826bd1aefa40e0ab5b340a9c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b4c612841547453e797f93a4c6504cd = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_9e23071265305bc2abf004ed35fef3cd = $(`<div id="html_9e23071265305bc2abf004ed35fef3cd" style="width: 100.0%; height: 100.0%;"><b>Stiftung SPI Pflegeschule</b><br/>Hallesches Ufer 32-38, 10963 Berlin<br/>Tel.: + 49 30 259 37 39 26 oder 14<br/><a href='https://www.spi-fachschulen.de' target='_blank'>https://www.spi-fachschulen.de</a></div>`)[0];
+                popup_2b4c612841547453e797f93a4c6504cd.setContent(html_9e23071265305bc2abf004ed35fef3cd);
+            
+        
+
+        marker_9811884b00d7f518a7f136c8e879b23c.bindPopup(popup_2b4c612841547453e797f93a4c6504cd)
+        ;
+
+        
+    
+    
+            marker_9811884b00d7f518a7f136c8e879b23c.bindTooltip(
+                `<div>
+                     Stiftung SPI Pflegeschule
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9811884b00d7f518a7f136c8e879b23c.setIcon(icon_d7c40056826bd1aefa40e0ab5b340a9c);
+            
+    
+            var marker_7dcc1b7d18d23f0e2f7d2a0b91f9f8a0 = L.marker(
+                [52.5079426, 13.39926],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_1626c724c2d2f1606b55969d03e7626d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_51cfc01195a66c7458a82123c1eec12a = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_d8fc9e550b6c0cf46bd6abb65892c423 = $(`<div id="html_d8fc9e550b6c0cf46bd6abb65892c423" style="width: 100.0%; height: 100.0%;"><b>VIA Bildungszentrum für Pflegeberufe</b><br/>Axel-Springer-Straße 42, 10969 Berlin<br/>Tel.: + 49 30 253 739 27<br/><a href='https://via-bildungszentrum.de' target='_blank'>https://via-bildungszentrum.de</a></div>`)[0];
+                popup_51cfc01195a66c7458a82123c1eec12a.setContent(html_d8fc9e550b6c0cf46bd6abb65892c423);
+            
+        
+
+        marker_7dcc1b7d18d23f0e2f7d2a0b91f9f8a0.bindPopup(popup_51cfc01195a66c7458a82123c1eec12a)
+        ;
+
+        
+    
+    
+            marker_7dcc1b7d18d23f0e2f7d2a0b91f9f8a0.bindTooltip(
+                `<div>
+                     VIA Bildungszentrum für Pflegeberufe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7dcc1b7d18d23f0e2f7d2a0b91f9f8a0.setIcon(icon_1626c724c2d2f1606b55969d03e7626d);
+            
+    
+            var marker_ce06824baf8ac2455003ceeddd866f42 = L.marker(
+                [52.5000715, 13.4348491],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_384851fe0d144ccc337c6c3dc1326450 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96871bbac53e32df5aeeade91fb0ac52 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_5a845cf01f2b2d31bc0d658df557861e = $(`<div id="html_5a845cf01f2b2d31bc0d658df557861e" style="width: 100.0%; height: 100.0%;"><b>Vitanas Akademie gGmbH</b><br/>Skalitzer Straße 85-86, 10997 Berlin<br/>Tel.: + 49 30 54 98 86 0<br/><a href='https://www.vitanas.de' target='_blank'>https://www.vitanas.de</a></div>`)[0];
+                popup_96871bbac53e32df5aeeade91fb0ac52.setContent(html_5a845cf01f2b2d31bc0d658df557861e);
+            
+        
+
+        marker_ce06824baf8ac2455003ceeddd866f42.bindPopup(popup_96871bbac53e32df5aeeade91fb0ac52)
+        ;
+
+        
+    
+    
+            marker_ce06824baf8ac2455003ceeddd866f42.bindTooltip(
+                `<div>
+                     Vitanas Akademie gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ce06824baf8ac2455003ceeddd866f42.setIcon(icon_384851fe0d144ccc337c6c3dc1326450);
+            
+    
+            var marker_8d4fda7e85dc5aff350d10f1a7c28dd3 = L.marker(
+                [52.43046, 13.1620544],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_fd5782b0f4f949fc6f2c9b9efad4bc1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89bcedf59b575fdb72940d65956aa0b3 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_f6e492a946c1f0f0555c58483c518e73 = $(`<div id="html_f6e492a946c1f0f0555c58483c518e73" style="width: 100.0%; height: 100.0%;"><b>Wannseeschulen für Gesundheitsberufe</b><br/>Zum Heckeshorn 36, 14109 Berlin<br/>Tel.: + 49 30 80686 010<br/><a href='https://wannseeschulen.de' target='_blank'>https://wannseeschulen.de</a></div>`)[0];
+                popup_89bcedf59b575fdb72940d65956aa0b3.setContent(html_f6e492a946c1f0f0555c58483c518e73);
+            
+        
+
+        marker_8d4fda7e85dc5aff350d10f1a7c28dd3.bindPopup(popup_89bcedf59b575fdb72940d65956aa0b3)
+        ;
+
+        
+    
+    
+            marker_8d4fda7e85dc5aff350d10f1a7c28dd3.bindTooltip(
+                `<div>
+                     Wannseeschulen für Gesundheitsberufe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8d4fda7e85dc5aff350d10f1a7c28dd3.setIcon(icon_fd5782b0f4f949fc6f2c9b9efad4bc1d);
+            
+    
+            var marker_e1cdc44e4ebfc4b177eeb539ea15ff27 = L.marker(
+                [52.455915, 13.3890599],
+                {
+}
+            ).addTo(map_601036c492ab7da682288ed028982ef0);
+        
+    
+            var icon_1fdd3fe7efbc253c940d2574e545be49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5eb674e5accd9a9ca88ce7ea7ad7c795 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_6d4513888dbf4a4d8b3ec7302da854f0 = $(`<div id="html_6d4513888dbf4a4d8b3ec7302da854f0" style="width: 100.0%; height: 100.0%;"><b>WBS TRAINING SCHULEN gGmbH</b><br/>Lorenzweg 5, 12099 Berlin<br/>Tel.: + 49 30 347 27 916<br/><a href='https://www.wbs-schulen.de' target='_blank'>https://www.wbs-schulen.de</a></div>`)[0];
+                popup_5eb674e5accd9a9ca88ce7ea7ad7c795.setContent(html_6d4513888dbf4a4d8b3ec7302da854f0);
+            
+        
+
+        marker_e1cdc44e4ebfc4b177eeb539ea15ff27.bindPopup(popup_5eb674e5accd9a9ca88ce7ea7ad7c795)
+        ;
+
+        
+    
+    
+            marker_e1cdc44e4ebfc4b177eeb539ea15ff27.bindTooltip(
+                `<div>
+                     WBS TRAINING SCHULEN gGmbH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1cdc44e4ebfc4b177eeb539ea15ff27.setIcon(icon_1fdd3fe7efbc253c940d2574e545be49);
+            
+</script>
+</html>
